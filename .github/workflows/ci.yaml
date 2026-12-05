@@ -52,7 +52,7 @@ jobs:
         with:
           fetch-depth: "0"
       - id: semver
-        uses: lukaszraczylo/semver-generator@5fee31c0a20b09f3efa234d71110f9465d740623 # v1.18.66
+        uses: lukaszraczylo/semver-generator@a411f654f3a504b154bb8c9453483e3a87f8c057 # v1.18.68
         with:
           config_file: .github/semver.yaml
           repository_local: true
